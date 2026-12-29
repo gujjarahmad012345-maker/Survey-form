@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+<h1 id=title> Survey </h1>
+  <p id=description>  asi kia bat hui h shjdjh</p>
+<form id=survey-form> 
+ <label id=name-label>Name </label> <input type=text id=name required placeholder= Jon.....> </input>
+
+ <label id=email-label>Email </label> <input id=email type=email placeholder=abcd@gmail.com required> </input>
+  <label id=number-label>Number </label>
+  <input id=number min=11 type=number max=11 placeholder =030------> </input>
+<select id=dropdown> <option> abc </option> <option>bcd </option> </select> 
+<input type=radio value=4 name=1st value=4>   </input> 
+<input type=radio name=1st  value=4>  </input>
+<input type=radio name=1st value=4>  </input>
+
+<input  type=radio value=4 name=2nd value=4> </input>
+<input type=radio name=2nd value=4>  </input>
+<input type=radio name=2nd value=4>  </input>
+<input type=checkbox value=4> </input>
+<input type=checkbox value=4> </input>
+
+<textarea> </textarea>
+<input type=submit id=submit></input>
+</form>
+  <body></body>
+</html>
